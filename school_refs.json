@@ -1,0 +1,5225 @@
+{
+ "format": "schoolrefs",
+ "schema": 1,
+ "version": "2026.12.24",
+ "date": "2026-12-23",
+ "countries": {
+  "BY": "Беларусь",
+  "RU": "Россия"
+ },
+ "lists": {
+  "institution_types": {
+   "title": "Типы учреждений образования",
+   "description": "Поле «Тип» в паспорте учреждения. Беларусь — Кодекс об образовании, Россия — ст. 23 Федерального закона № 273-ФЗ.",
+   "items": [
+    {
+     "code": "type.by.01",
+     "name": "учреждение дошкольного образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.02",
+     "name": "учреждение общего среднего образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.03",
+     "name": "учреждение специального образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.04",
+     "name": "учреждение профессионально-технического образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.05",
+     "name": "учреждение среднего специального образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.06",
+     "name": "учреждение высшего образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.07",
+     "name": "учреждение дополнительного образования детей и молодёжи",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.08",
+     "name": "учреждение дополнительного образования взрослых",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.09",
+     "name": "социально-педагогическое учреждение",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.10",
+     "name": "специальное учебно-воспитательное учреждение",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.11",
+     "name": "специальное лечебно-воспитательное учреждение",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.12",
+     "name": "воспитательно-оздоровительное учреждение",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.by.13",
+     "name": "иное учреждение образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "type.ru.01",
+     "name": "дошкольная образовательная организация",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "type.ru.02",
+     "name": "общеобразовательная организация",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "type.ru.03",
+     "name": "профессиональная образовательная организация",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "type.ru.04",
+     "name": "образовательная организация высшего образования",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "type.ru.05",
+     "name": "организация дополнительного образования",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "type.ru.06",
+     "name": "организация дополнительного профессионального образования",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "institution_kinds": {
+   "title": "Виды учреждений образования",
+   "description": "Поле «Вид» в паспорте. Связан с типом (parent); вид «колледж», «университет», «институт», «академия» включает режим колледжа/ВУЗа.",
+   "items": [
+    {
+     "code": "kind.by.001",
+     "name": "социально-педагогический центр",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.09"
+    },
+    {
+     "code": "kind.by.002",
+     "name": "детский дом",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.09"
+    },
+    {
+     "code": "kind.by.003",
+     "name": "детская деревня, детский городок",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.09"
+    },
+    {
+     "code": "kind.by.004",
+     "name": "специальная школа закрытого типа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.10"
+    },
+    {
+     "code": "kind.by.005",
+     "name": "специальное профессионально-техническое училище закрытого типа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.10"
+    },
+    {
+     "code": "kind.by.006",
+     "name": "детский сад",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.01"
+    },
+    {
+     "code": "kind.by.007",
+     "name": "специальная лечебно-воспитательная школа закрытого типа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.11"
+    },
+    {
+     "code": "kind.by.008",
+     "name": "специальное лечебно-воспитательное профессионально-техническое училище закрытого типа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.11"
+    },
+    {
+     "code": "kind.by.009",
+     "name": "санаторный детский сад",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.01"
+    },
+    {
+     "code": "kind.by.010",
+     "name": "дошкольный центр развития ребенка",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.01"
+    },
+    {
+     "code": "kind.by.011",
+     "name": "санаторная школа-интернат",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.012",
+     "name": "гимназия – колледж искусств",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.013",
+     "name": "училище олимпийского резерва",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.014",
+     "name": "начальная школа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.015",
+     "name": "базовая школа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.016",
+     "name": "средняя школа",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.017",
+     "name": "гимназия",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.018",
+     "name": "лицей",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.019",
+     "name": "специализированный лицей",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.020",
+     "name": "суворовское военное училище",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.021",
+     "name": "кадетское училище",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.022",
+     "name": "школа-интернат для детей-сирот и детей, оставшихся без попечения родителей",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.02"
+    },
+    {
+     "code": "kind.by.023",
+     "name": "колледж",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.05"
+    },
+    {
+     "code": "kind.by.024",
+     "name": "университет",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.06"
+    },
+    {
+     "code": "kind.by.025",
+     "name": "академия (консерватория)",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.06"
+    },
+    {
+     "code": "kind.by.026",
+     "name": "институт",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.06"
+    },
+    {
+     "code": "kind.by.027",
+     "name": "специальный детский сад",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.03"
+    },
+    {
+     "code": "kind.by.028",
+     "name": "специальная школа, специальная школа-интернат",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.03"
+    },
+    {
+     "code": "kind.by.029",
+     "name": "центр коррекционно-развивающего обучения и реабилитации",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.03"
+    },
+    {
+     "code": "kind.by.030",
+     "name": "иные учреждения специального образования",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.03"
+    },
+    {
+     "code": "kind.by.031",
+     "name": "центр (дворец)",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.07"
+    },
+    {
+     "code": "kind.by.032",
+     "name": "детская школа искусств",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.07"
+    },
+    {
+     "code": "kind.by.033",
+     "name": "детский технопарк",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.07"
+    },
+    {
+     "code": "kind.by.034",
+     "name": "академия образования",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.035",
+     "name": "академия последипломного образования",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.036",
+     "name": "институт повышения квалификации и переподготовки",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.037",
+     "name": "институт развития образования",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.038",
+     "name": "институт профессионального образования",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.039",
+     "name": "институт контроля знаний",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.040",
+     "name": "центр подготовки, повышения квалификации и переподготовки кадров",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.08"
+    },
+    {
+     "code": "kind.by.041",
+     "name": "образовательно-оздоровительный центр",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.12"
+    },
+    {
+     "code": "kind.by.042",
+     "name": "оздоровительный лагерь",
+     "countries": [
+      "BY"
+     ],
+     "parent": "type.by.12"
+    },
+    {
+     "code": "kind.ru.001",
+     "name": "начальная общеобразовательная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.002",
+     "name": "основная общеобразовательная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.003",
+     "name": "средняя общеобразовательная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.004",
+     "name": "средняя общеобразовательная школа с углублённым изучением отдельных предметов",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.005",
+     "name": "гимназия",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.006",
+     "name": "лицей",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.007",
+     "name": "центр образования",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.008",
+     "name": "школа-интернат",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.009",
+     "name": "кадетская школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.010",
+     "name": "кадетская школа-интернат",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.011",
+     "name": "кадетский корпус",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.012",
+     "name": "вечерняя (сменная) общеобразовательная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.013",
+     "name": "общеобразовательная школа для обучающихся с ОВЗ",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.014",
+     "name": "президентское кадетское училище",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.015",
+     "name": "суворовское военное училище",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.016",
+     "name": "нахимовское военно-морское училище",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.02"
+    },
+    {
+     "code": "kind.ru.017",
+     "name": "детский сад",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.018",
+     "name": "детский сад общеразвивающего вида",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.019",
+     "name": "детский сад компенсирующего вида",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.020",
+     "name": "детский сад комбинированного вида",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.021",
+     "name": "центр развития ребёнка — детский сад",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.022",
+     "name": "ясли-сад",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.01"
+    },
+    {
+     "code": "kind.ru.023",
+     "name": "колледж",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.03"
+    },
+    {
+     "code": "kind.ru.024",
+     "name": "техникум",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.03"
+    },
+    {
+     "code": "kind.ru.025",
+     "name": "училище",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.03"
+    },
+    {
+     "code": "kind.ru.026",
+     "name": "университет",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.04"
+    },
+    {
+     "code": "kind.ru.027",
+     "name": "институт",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.04"
+    },
+    {
+     "code": "kind.ru.028",
+     "name": "академия",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.04"
+    },
+    {
+     "code": "kind.ru.029",
+     "name": "консерватория",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.04"
+    },
+    {
+     "code": "kind.ru.030",
+     "name": "центр дополнительного образования",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.031",
+     "name": "дом детского творчества",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.032",
+     "name": "дворец детского творчества",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.033",
+     "name": "детская школа искусств",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.034",
+     "name": "детская музыкальная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.035",
+     "name": "детская художественная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.036",
+     "name": "спортивная школа",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.037",
+     "name": "станция юных техников",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.038",
+     "name": "станция юных натуралистов",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.039",
+     "name": "детский технопарк",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.05"
+    },
+    {
+     "code": "kind.ru.040",
+     "name": "институт развития образования",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.06"
+    },
+    {
+     "code": "kind.ru.041",
+     "name": "институт повышения квалификации",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.06"
+    },
+    {
+     "code": "kind.ru.042",
+     "name": "учебный центр",
+     "countries": [
+      "RU"
+     ],
+     "parent": "type.ru.06"
+    }
+   ]
+  },
+  "subjects": {
+   "title": "Предметы",
+   "description": "Предметы для нагрузки, журнала и тестов. kind: lesson — урочный, extra — внеурочная деятельность.",
+   "items": [
+    {
+     "code": "subj.by.001",
+     "name": "Адаптивная физическая культура",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.002",
+     "name": "Английский язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.003",
+     "name": "Астрономия",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.004",
+     "name": "Беларуская літаратура",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.005",
+     "name": "Беларуская літаратура (літаратурнае чытанне)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.006",
+     "name": "Беларуская мова",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.007",
+     "name": "Беларуская мова (інтэграцыя)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.008",
+     "name": "Белорусская литература (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.009",
+     "name": "Белорусский язык и литература",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.010",
+     "name": "Белорусский язык (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.011",
+     "name": "Белорусский язык и чтение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.012",
+     "name": "Биология",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.013",
+     "name": "Биология (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.014",
+     "name": "Биология (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.015",
+     "name": "Введение в педагогическую профессию",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.016",
+     "name": "Введение в школьную жизнь",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.017",
+     "name": "Великая Отечественная война",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.018",
+     "name": "Всемирная история",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.019",
+     "name": "География",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.020",
+     "name": "География (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.021",
+     "name": "Допризывная и медицинская подготовка",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.022",
+     "name": "Еврейская литература",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.023",
+     "name": "Жестовый язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.024",
+     "name": "Иврит",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.025",
+     "name": "Изобразительная деятельность",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.026",
+     "name": "Изобразительное искусство",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.027",
+     "name": "Иностранный язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.028",
+     "name": "Информатика",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.029",
+     "name": "Информационный час",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.030",
+     "name": "Искусство (отечественная и мировая художественная культура)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.031",
+     "name": "Испанский язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.032",
+     "name": "История Беларуси",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.033",
+     "name": "История Беларуси в контексте всемирной истории",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.034",
+     "name": "История Беларуси в контексте всемирной истории (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.035",
+     "name": "История Беларуси (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.036",
+     "name": "История Древнего мира",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.037",
+     "name": "Китайский язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.038",
+     "name": "Классный час",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.039",
+     "name": "Коммуникация",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.040",
+     "name": "Коррекционное занятие",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.041",
+     "name": "Коррекция нарушений устной речи",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.042",
+     "name": "Литература национального меньшинства",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.043",
+     "name": "Літартурнае чытанне (інтэграцыя)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.044",
+     "name": "Логоритмика",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.045",
+     "name": "Математика",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.046",
+     "name": "Математика (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.047",
+     "name": "Математика (интеграция ИН)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.048",
+     "name": "Математика (интеграция ТО)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.049",
+     "name": "Математика (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.050",
+     "name": "Музыка",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.051",
+     "name": "Музыкально-ритмические занятия",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.052",
+     "name": "Немецкий язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.053",
+     "name": "Обработка древесины",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.054",
+     "name": "Обработка ткани",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.055",
+     "name": "Обучение грамоте (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.056",
+     "name": "Обучение грамоте (письмо)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.057",
+     "name": "Обучение грамоте (чтение)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.058",
+     "name": "Обучение чтению (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.059",
+     "name": "Общественно-полезный труд",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.060",
+     "name": "Обществоведение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.061",
+     "name": "Обществоведение (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.062",
+     "name": "Ориентировка в окружающем мире",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.063",
+     "name": "Основы безопасности жизнедеятельности",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.064",
+     "name": "Основы жизнедеятельности",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.065",
+     "name": "Охрана труда",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.066",
+     "name": "Плетение из ивового прута",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.067",
+     "name": "Поддерживающее занятие",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.068",
+     "name": "Практическая деятельность",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.069",
+     "name": "Практическая математика",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.070",
+     "name": "Предметно-практическая деятельность",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.071",
+     "name": "Предметно-практическое обучение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.072",
+     "name": "Производственное обучение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.073",
+     "name": "Развитие познавательной деятельности",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.074",
+     "name": "Развитие речи",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.075",
+     "name": "Развитие эмоционально-волевой сферы",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.076",
+     "name": "Русская литература",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.077",
+     "name": "Русская литература (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.078",
+     "name": "Русская литература (литературное чтение)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.079",
+     "name": "Русский язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.080",
+     "name": "Русский язык (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.081",
+     "name": "Русский язык (интеграция ИН)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.082",
+     "name": "Русский язык (интеграция ТНР)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.083",
+     "name": "Русский язык (интеграция ТО)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.084",
+     "name": "Русский язык и чтение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.085",
+     "name": "Русский язык (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.086",
+     "name": "Санитарно-гигиеническое умение и самообслуживание",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.087",
+     "name": "Сенсомоторное обучение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.088",
+     "name": "Социальная адаптация",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.089",
+     "name": "Социально-бытовая ориентировка",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.090",
+     "name": "Социальное ориентирование",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.091",
+     "name": "Стимулирующее занятие",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.092",
+     "name": "Трудовое обучение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.093",
+     "name": "Трудовое обучение (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.094",
+     "name": "Физика",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.095",
+     "name": "Физика (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.096",
+     "name": "Физическая культура и здоровье",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.097",
+     "name": "Физическая культура и здоровье (общая)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.098",
+     "name": "Формирование игровой деятельности",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.099",
+     "name": "Формирование навыков коммуникации и взаимодействия",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.100",
+     "name": "Французский язык",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.101",
+     "name": "Химия",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.102",
+     "name": "Химия (подгруппы)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.103",
+     "name": "Хозяйственно-бытовой труд",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.104",
+     "name": "Чалавек і свет. Мая Радзіма – Беларусь",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.105",
+     "name": "Час здоровья и спорта",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.106",
+     "name": "Человек и мир",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.107",
+     "name": "Человек и мир (интеграция)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.108",
+     "name": "Человек и мир (интеграция ИН)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.109",
+     "name": "Человек и мир (интеграция ТО)",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.110",
+     "name": "Черчение",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.111",
+     "name": "Элементы арифметики",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.112",
+     "name": "Элементы грамоты и развитие речи на уроках коммуникации",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.113",
+     "name": "Элементы компьютерной грамоты",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.114",
+     "name": "Элементы экономических знаний",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.by.115",
+     "name": "Язык национального меньшинства",
+     "countries": [
+      "BY"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.001",
+     "name": "Русский язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.002",
+     "name": "Литературное чтение",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.003",
+     "name": "Литература",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.004",
+     "name": "Родной язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.005",
+     "name": "Литературное чтение на родном языке",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.006",
+     "name": "Родная литература",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.007",
+     "name": "Иностранный язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.008",
+     "name": "Английский язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.009",
+     "name": "Немецкий язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.010",
+     "name": "Французский язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.011",
+     "name": "Испанский язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.012",
+     "name": "Китайский язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.013",
+     "name": "Второй иностранный язык",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.014",
+     "name": "Математика",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.015",
+     "name": "Алгебра",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.016",
+     "name": "Геометрия",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.017",
+     "name": "Вероятность и статистика",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.018",
+     "name": "Информатика",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.019",
+     "name": "Окружающий мир",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.020",
+     "name": "История",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.021",
+     "name": "Обществознание",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.022",
+     "name": "География",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.023",
+     "name": "Биология",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.024",
+     "name": "Физика",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.025",
+     "name": "Химия",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.026",
+     "name": "Естествознание",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.027",
+     "name": "Россия в мире",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.028",
+     "name": "Экология",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.029",
+     "name": "Изобразительное искусство",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.030",
+     "name": "Музыка",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.031",
+     "name": "Труд (технология)",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson",
+     "note": "с 01.09.2024 вместо «Технологии»"
+    },
+    {
+     "code": "subj.ru.032",
+     "name": "Физическая культура",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.033",
+     "name": "Адаптивная физическая культура",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.034",
+     "name": "Основы безопасности и защиты Родины",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson",
+     "note": "с 01.09.2024 вместо ОБЖ"
+    },
+    {
+     "code": "subj.ru.035",
+     "name": "Основы религиозных культур и светской этики",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.036",
+     "name": "Основы духовно-нравственной культуры народов России",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.037",
+     "name": "Индивидуальный проект",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson"
+    },
+    {
+     "code": "subj.ru.038",
+     "name": "Технология",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson",
+     "note": "заменён «Трудом (технологией)» с 01.09.2024",
+     "obsolete": true
+    },
+    {
+     "code": "subj.ru.039",
+     "name": "Основы безопасности жизнедеятельности",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson",
+     "note": "заменён ОБЗР с 01.09.2024",
+     "obsolete": true
+    },
+    {
+     "code": "subj.ru.040",
+     "name": "Астрономия",
+     "countries": [
+      "RU"
+     ],
+     "kind": "lesson",
+     "note": "нет в учебном плане ФОП СОО",
+     "obsolete": true
+    },
+    {
+     "code": "subj.ru.041",
+     "name": "Разговоры о важном",
+     "countries": [
+      "RU"
+     ],
+     "kind": "extra"
+    },
+    {
+     "code": "subj.ru.042",
+     "name": "Россия — мои горизонты",
+     "countries": [
+      "RU"
+     ],
+     "kind": "extra"
+    },
+    {
+     "code": "subj.ru.043",
+     "name": "Семьеведение",
+     "countries": [
+      "RU"
+     ],
+     "kind": "extra"
+    }
+   ]
+  },
+  "foreign_languages": {
+   "title": "Иностранные языки",
+   "description": "Поля «Иностранный язык 1 и 2» у ученика, краткое название — в журнале и подгруппах.",
+   "items": [
+    {
+     "code": "flang.01",
+     "name": "Английский язык",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "short": "Англ. яз."
+    },
+    {
+     "code": "flang.02",
+     "name": "Испанский язык",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "short": "Исп. яз."
+    },
+    {
+     "code": "flang.03",
+     "name": "Китайский язык",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "short": "Кит. яз."
+    },
+    {
+     "code": "flang.04",
+     "name": "Немецкий язык",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "short": "Нем. яз."
+    },
+    {
+     "code": "flang.05",
+     "name": "Французский язык",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "short": "Франц. яз."
+    }
+   ]
+  },
+  "instruction_languages": {
+   "title": "Языки обучения и воспитания",
+   "description": "Паспорт учреждения и поле «Язык обучения» у ученика и класса.",
+   "items": [
+    {
+     "code": "ilang.by.01",
+     "name": "русский",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "ilang.by.02",
+     "name": "белорусский",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "ilang.by.03",
+     "name": "русский и белорусский",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "ilang.ru.01",
+     "name": "русский",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ilang.ru.02",
+     "name": "русский и родной язык",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "class_types": {
+   "title": "Типы классов",
+   "description": "Поле «Тип класса»; ext_code — код для отчётности отдела образования (Беларусь).",
+   "items": [
+    {
+     "code": "ctype.by.01",
+     "name": "Вечерние классы",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000006"
+    },
+    {
+     "code": "ctype.by.02",
+     "name": "Иные классы",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000010"
+    },
+    {
+     "code": "ctype.by.03",
+     "name": "классы",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000001"
+    },
+    {
+     "code": "ctype.by.04",
+     "name": "Классы, в котором изучается язык национального меньшинства, литература национального меньшинства",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000002"
+    },
+    {
+     "code": "ctype.by.05",
+     "name": "Классы, в которых осуществляется изучение отдельных учебных предметов, модулей на повышенном уровне",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000004"
+    },
+    {
+     "code": "ctype.by.06",
+     "name": "Классы, в которых осуществляется изучение отдельных учебных предметов, модулей на повышенном уровне в рамках организации профильного обучения",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000005"
+    },
+    {
+     "code": "ctype.by.07",
+     "name": "Классы интегрированного обучения и воспитания",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000009"
+    },
+    {
+     "code": "ctype.by.08",
+     "name": "Классы совместного обучения и воспитания",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000007"
+    },
+    {
+     "code": "ctype.by.09",
+     "name": "Специализированные по спорту классы",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000003"
+    },
+    {
+     "code": "ctype.by.10",
+     "name": "Специальные классы",
+     "countries": [
+      "BY"
+     ],
+     "ext_code": "1039000008"
+    },
+    {
+     "code": "ctype.ru.01",
+     "name": "общеобразовательный класс",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.02",
+     "name": "класс с углублённым изучением отдельных предметов",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.03",
+     "name": "профильный класс",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.04",
+     "name": "кадетский класс",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.05",
+     "name": "класс для обучающихся с ОВЗ (по адаптированной программе)",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.06",
+     "name": "класс компенсирующего обучения",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.07",
+     "name": "вечерний (сменный) класс",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "ctype.ru.08",
+     "name": "иной класс",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "class_profiles": {
+   "title": "Профили обучения",
+   "description": "Профиль 10–11 классов по ФГОС СОО (Россия). В Беларуси профильное обучение задаётся типом класса.",
+   "items": [
+    {
+     "code": "profile.ru.01",
+     "name": "естественно-научный",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "profile.ru.02",
+     "name": "гуманитарный",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "profile.ru.03",
+     "name": "социально-экономический",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "profile.ru.04",
+     "name": "технологический",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "profile.ru.05",
+     "name": "универсальный",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "study_levels": {
+   "title": "Уровни изучения предметов",
+   "description": "Поле «Уровень» у нагрузки.",
+   "items": [
+    {
+     "code": "slevel.by.01",
+     "name": "Базовый",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "slevel.by.02",
+     "name": "Повышенный",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "slevel.by.03",
+     "name": "Углубленный",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "slevel.ru.01",
+     "name": "базовый",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "slevel.ru.02",
+     "name": "углублённый",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "education_levels": {
+   "title": "Ступени и уровни общего образования",
+   "description": "Итоги и отчёты по ступеням (Беларусь) или уровням (Россия); параллели — в grades.",
+   "items": [
+    {
+     "code": "edlevel.by.01",
+     "name": "I ступень — начальное образование",
+     "countries": [
+      "BY"
+     ],
+     "short": "I ступень",
+     "grades": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "code": "edlevel.by.02",
+     "name": "II ступень — базовое образование",
+     "countries": [
+      "BY"
+     ],
+     "short": "II ступень",
+     "grades": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "code": "edlevel.by.03",
+     "name": "III ступень — среднее образование",
+     "countries": [
+      "BY"
+     ],
+     "short": "III ступень",
+     "grades": [
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "code": "edlevel.ru.01",
+     "name": "начальное общее образование",
+     "countries": [
+      "RU"
+     ],
+     "short": "НОО",
+     "grades": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "code": "edlevel.ru.02",
+     "name": "основное общее образование",
+     "countries": [
+      "RU"
+     ],
+     "short": "ООО",
+     "grades": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "code": "edlevel.ru.03",
+     "name": "среднее общее образование",
+     "countries": [
+      "RU"
+     ],
+     "short": "СОО",
+     "grades": [
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  "study_forms": {
+   "title": "Формы получения образования",
+   "description": "Поле «Форма обучения» у ученика.",
+   "items": [
+    {
+     "code": "sform.by.01",
+     "name": "в учреждении образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "sform.by.02",
+     "name": "на дому",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "sform.by.03",
+     "name": "семейное обучение",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "sform.by.04",
+     "name": "экстернат",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "sform.by.05",
+     "name": "специальная интегрированная группа/класс",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "sform.ru.01",
+     "name": "очная",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "sform.ru.02",
+     "name": "очно-заочная",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "sform.ru.03",
+     "name": "заочная",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "sform.ru.04",
+     "name": "на дому",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "sform.ru.05",
+     "name": "семейное образование",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "sform.ru.06",
+     "name": "самообразование",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "family_traits": {
+   "title": "Характеристики семьи",
+   "description": "Социальный паспорт класса. Видят классный руководитель, социальный педагог, психолог и администрация.",
+   "items": [
+    {
+     "code": "family.by.01",
+     "name": "Есть родитель-инвалид",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.02",
+     "name": "Замещающая",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.03",
+     "name": "Малоимущая",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.04",
+     "name": "Малообеспеченная",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.05",
+     "name": "Находится в СОП",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.06",
+     "name": "Семья воинов-интернационалистов",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.by.07",
+     "name": "Семья ликвидаторов последствий на ЧАЭС",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "family.ru.01",
+     "name": "многодетная",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.02",
+     "name": "малоимущая",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.03",
+     "name": "неполная",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.04",
+     "name": "опекунская (приёмная)",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.05",
+     "name": "есть родитель-инвалид",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.06",
+     "name": "находится в социально опасном положении",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "family.ru.07",
+     "name": "семья участника специальной военной операции",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "development_disorders": {
+   "title": "Нарушения развития / категории ОВЗ",
+   "description": "Уточнение к отметке «ОПФР» (Беларусь) или «ОВЗ» (Россия). Чувствительные данные: не печатаются в общих формах.",
+   "items": [
+    {
+     "code": "dev.by.01",
+     "name": "интеллектуальная недостаточность",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.02",
+     "name": "нарушения зрения",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.03",
+     "name": "нарушения слуха",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.04",
+     "name": "нарушения функций ОДА",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.05",
+     "name": "расстройства аутистического спектра",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.06",
+     "name": "трудности в обучении",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.07",
+     "name": "тяжелые, множественные нарушения",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.by.08",
+     "name": "тяжелые нарушения речи",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "dev.ru.01",
+     "name": "глухие",
+     "countries": [
+      "RU"
+     ],
+     "short": "глухие"
+    },
+    {
+     "code": "dev.ru.02",
+     "name": "слабослышащие и позднооглохшие",
+     "countries": [
+      "RU"
+     ],
+     "short": "слабослыш."
+    },
+    {
+     "code": "dev.ru.03",
+     "name": "слепые",
+     "countries": [
+      "RU"
+     ],
+     "short": "слепые"
+    },
+    {
+     "code": "dev.ru.04",
+     "name": "слабовидящие",
+     "countries": [
+      "RU"
+     ],
+     "short": "слабовид."
+    },
+    {
+     "code": "dev.ru.05",
+     "name": "тяжёлые нарушения речи",
+     "countries": [
+      "RU"
+     ],
+     "short": "ТНР"
+    },
+    {
+     "code": "dev.ru.06",
+     "name": "нарушения опорно-двигательного аппарата",
+     "countries": [
+      "RU"
+     ],
+     "short": "НОДА"
+    },
+    {
+     "code": "dev.ru.07",
+     "name": "задержка психического развития",
+     "countries": [
+      "RU"
+     ],
+     "short": "ЗПР"
+    },
+    {
+     "code": "dev.ru.08",
+     "name": "расстройства аутистического спектра",
+     "countries": [
+      "RU"
+     ],
+     "short": "РАС"
+    },
+    {
+     "code": "dev.ru.09",
+     "name": "умственная отсталость (интеллектуальные нарушения)",
+     "countries": [
+      "RU"
+     ],
+     "short": "УО"
+    },
+    {
+     "code": "dev.ru.10",
+     "name": "тяжёлые множественные нарушения развития",
+     "countries": [
+      "RU"
+     ],
+     "short": "ТМНР"
+    }
+   ]
+  },
+  "disability_groups": {
+   "title": "Инвалидность",
+   "description": "Уточнение к отметке «Инвалидность». Чувствительные данные.",
+   "items": [
+    {
+     "code": "disab.by.01",
+     "name": "инвалид",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "disab.by.02",
+     "name": "инвалид с детства",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "disab.ru.01",
+     "name": "ребёнок-инвалид",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "disab.ru.02",
+     "name": "инвалид I группы",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "disab.ru.03",
+     "name": "инвалид II группы",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "disab.ru.04",
+     "name": "инвалид III группы",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "disab.ru.05",
+     "name": "инвалид с детства",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "medals": {
+   "title": "Медали выпускников",
+   "description": "Раздел «Выпускники» паспорта и итоги года.",
+   "items": [
+    {
+     "code": "medal.by.01",
+     "name": "золотая медаль",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "medal.by.02",
+     "name": "серебряная медаль",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "medal.ru.01",
+     "name": "медаль «За особые успехи в учении» I степени",
+     "countries": [
+      "RU"
+     ],
+     "short": "I степени"
+    },
+    {
+     "code": "medal.ru.02",
+     "name": "медаль «За особые успехи в учении» II степени",
+     "countries": [
+      "RU"
+     ],
+     "short": "II степени"
+    }
+   ]
+  },
+  "equipment": {
+   "title": "Виды оборудования",
+   "description": "План кабинета и раздел «Оснащённость» паспорта.",
+   "items": [
+    {
+     "code": "equip.01",
+     "name": "Бегущая строка",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.02",
+     "name": "Интерактивная доска",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.03",
+     "name": "Персональный компьютер",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.04",
+     "name": "Принтер",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.05",
+     "name": "Проектор",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.06",
+     "name": "Сканер",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.07",
+     "name": "Ноутбук",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.08",
+     "name": "МФУ",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "equip.09",
+     "name": "Телевизор",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "countries": {
+   "title": "Страны мира",
+   "description": "Гражданство ученика, страна прибытия.",
+   "items": [
+    {
+     "code": "country.001",
+     "name": "Австралия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.002",
+     "name": "Австрийская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.003",
+     "name": "Аландские Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.004",
+     "name": "Алжирская Народная Демократическая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.005",
+     "name": "Американское Самоа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.006",
+     "name": "Ангилья",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.007",
+     "name": "Антарктида",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.008",
+     "name": "Антигуа и Барбуда",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.009",
+     "name": "Арабская Республика Египет",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.010",
+     "name": "Аргентинская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.011",
+     "name": "Аруба",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.012",
+     "name": "Барбадос",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.013",
+     "name": "Белиз",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.014",
+     "name": "Бермудские Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.015",
+     "name": "Боливарийская Республика Венесуэла",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.016",
+     "name": "Бонэйр, Синт-Эстатиус И Саба",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.017",
+     "name": "Босния И Герцеговина",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.018",
+     "name": "Британская Территория в Индийском океане",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.019",
+     "name": "Британские Виргинские Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.020",
+     "name": "Буркина-Фасо",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.021",
+     "name": "Великое Герцогство Люксембург",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.022",
+     "name": "Венгрия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.023",
+     "name": "Виргинские Острова Соединенных Штатов",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.024",
+     "name": "Восточная Республика Уругвай",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.025",
+     "name": "Габонская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.026",
+     "name": "Гваделупа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.027",
+     "name": "Гвинейская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.028",
+     "name": "Гернси",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.029",
+     "name": "Гибралтар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.030",
+     "name": "Государство Бруней-Даруссалам",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.031",
+     "name": "Государство Израиль",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.032",
+     "name": "Государство Катар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.033",
+     "name": "Государство Кувейт",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.034",
+     "name": "Государство Ливия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.035",
+     "name": "Государство Палестина",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.036",
+     "name": "Государство Эритрея",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.037",
+     "name": "Гренада",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.038",
+     "name": "Гренландия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.039",
+     "name": "Греческая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.040",
+     "name": "Грузия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.041",
+     "name": "Гуам",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.042",
+     "name": "Демократическая Республика Конго",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.043",
+     "name": "Демократическая Республика Сан-Томе И Принсипи",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.044",
+     "name": "Демократическая Республика Тимор-Лесте",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.045",
+     "name": "Демократическая Социалистическая Республика Шри-Ланка",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.046",
+     "name": "Джерси",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.047",
+     "name": "Доминиканская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.048",
+     "name": "Западная Сахара",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.049",
+     "name": "Иорданское Хашимитское Королевство",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.050",
+     "name": "Ирландия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.051",
+     "name": "Исламская Республика Иран",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.052",
+     "name": "Исламская Республика Мавритания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.053",
+     "name": "Исламская Республика Пакистан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.054",
+     "name": "Исландия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.055",
+     "name": "Итальянская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.056",
+     "name": "Йеменская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.057",
+     "name": "Канада",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.058",
+     "name": "Китайская Народная Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.059",
+     "name": "Княжество Андорра",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.060",
+     "name": "Княжество Лихтенштейн",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.061",
+     "name": "Княжество Монако",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.062",
+     "name": "Кокосовые (Килинг) Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.063",
+     "name": "Кооперативная Республика Гайана",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.064",
+     "name": "Корейская Народно-Демократическая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.065",
+     "name": "Королевство Бахрейн",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.066",
+     "name": "Королевство Бельгии",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.067",
+     "name": "Королевство Бутан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.068",
+     "name": "Королевство Дания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.069",
+     "name": "Королевство Испания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.070",
+     "name": "Королевство Камбоджа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.071",
+     "name": "Королевство Лесото",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.072",
+     "name": "Королевство Марокко",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.073",
+     "name": "Королевство Нидерландов",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.074",
+     "name": "Королевство Норвегия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.075",
+     "name": "Королевство Саудовская Аравия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.076",
+     "name": "Королевство Таиланд",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.077",
+     "name": "Королевство Тонга",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.078",
+     "name": "Королевство Швеция",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.079",
+     "name": "Кыргызская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.080",
+     "name": "Кюрасао Кюрасао",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.081",
+     "name": "Лаосская Народно-Демократическая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.082",
+     "name": "Латвийская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.083",
+     "name": "Ливанская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.084",
+     "name": "Литовская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.085",
+     "name": "Лицо без гражданства",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.086",
+     "name": "Майотта",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.087",
+     "name": "Малайзия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.088",
+     "name": "Малые Тихоокеанские Отдаленные Острова Соединенных Штатов",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.089",
+     "name": "Мальдивская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.090",
+     "name": "Мартиника",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.091",
+     "name": "Мексиканские Соединенные Штаты",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.092",
+     "name": "Многонациональное Государство Боливия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.093",
+     "name": "Монголия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.094",
+     "name": "Монтсеррат",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.095",
+     "name": "Народная Республика Бангладеш",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.096",
+     "name": "Независимое Государство Папуа-Новая Гвинея",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.097",
+     "name": "Независимое Государство Самоа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.098",
+     "name": "Непал",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.099",
+     "name": "Новая Зеландия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.100",
+     "name": "Новая Каледония",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.101",
+     "name": "Объединенная Республика Танзания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.102",
+     "name": "Объединенные Арабские Эмираты",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.103",
+     "name": "Острова Кайман",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.104",
+     "name": "Острова Кука",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.105",
+     "name": "Острова Теркс И Кайкос",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.106",
+     "name": "Остров Буве",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.107",
+     "name": "Остров Мэн",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.108",
+     "name": "Остров Норфолк",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.109",
+     "name": "Остров Рождества",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.110",
+     "name": "Остров Херд И Острова Макдональд",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.111",
+     "name": "Папский Престол",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.112",
+     "name": "Переходное Исламское Государство Афганистан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.113",
+     "name": "Питкэрн",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.114",
+     "name": "Португальская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.115",
+     "name": "Пуэрто-Рико",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.116",
+     "name": "Республика Азербайджан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.117",
+     "name": "Республика Албания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.118",
+     "name": "Республика Ангола",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.119",
+     "name": "Республика Армения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.120",
+     "name": "Республика Беларусь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.121",
+     "name": "Республика Бенин",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.122",
+     "name": "Республика Болгария",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.123",
+     "name": "Республика Бурунди",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.124",
+     "name": "Республика Вануату",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.125",
+     "name": "Республика Гаити",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.126",
+     "name": "Республика Гамбия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.127",
+     "name": "Республика Гана",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.128",
+     "name": "Республика Гватемала",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.129",
+     "name": "Республика Гвинея-Бисау",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.130",
+     "name": "Республика Гондурас",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.131",
+     "name": "Республика Джибути",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.132",
+     "name": "Республика Замбия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.133",
+     "name": "Республика Зимбабве",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.134",
+     "name": "Республика Индия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.135",
+     "name": "Республика Индонезия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.136",
+     "name": "Республика Ирак",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.137",
+     "name": "Республика Кабо-Верде",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.138",
+     "name": "Республика Казахстан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.139",
+     "name": "Республика Камерун",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.140",
+     "name": "Республика Кения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.141",
+     "name": "Республика Кипр",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.142",
+     "name": "Республика Кирибати",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.143",
+     "name": "Республика Колумбия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.144",
+     "name": "Республика Конго",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.145",
+     "name": "Республика Корея",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.146",
+     "name": "Республика Коста-Рика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.147",
+     "name": "Республика Кот-Д'ивуар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.148",
+     "name": "Республика Куба",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.149",
+     "name": "Республика Либерия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.150",
+     "name": "Республика Маврикий",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.151",
+     "name": "Республика Мадагаскар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.152",
+     "name": "Республика Малави",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.153",
+     "name": "Республика Мали",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.154",
+     "name": "Республика Мальта",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.155",
+     "name": "Республика Маршалловы Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.156",
+     "name": "Республика Мозамбик",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.157",
+     "name": "Республика Молдова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.158",
+     "name": "Республика Намибия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.159",
+     "name": "Республика Науру",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.160",
+     "name": "Республика Нигер",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.161",
+     "name": "Республика Никарагуа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.162",
+     "name": "Республика Ниуэ",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.163",
+     "name": "Республика Островов Фиджи",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.164",
+     "name": "Республика Палау",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.165",
+     "name": "Республика Панама",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.166",
+     "name": "Республика Парагвай",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.167",
+     "name": "Республика Перу",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.168",
+     "name": "Республика Польша",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.169",
+     "name": "Республика Сан-Марино",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.170",
+     "name": "Республика Северная Македония",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.171",
+     "name": "Республика Сейшелы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.172",
+     "name": "Республика Сенегал",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.173",
+     "name": "Республика Сербия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.174",
+     "name": "Республика Сингапур",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.175",
+     "name": "Республика Словения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.176",
+     "name": "Республика Судан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.177",
+     "name": "Республика Суринам",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.178",
+     "name": "Республика Сьерра-Леоне",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.179",
+     "name": "Республика Таджикистан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.180",
+     "name": "Республика Тринидад И Тобаго",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.181",
+     "name": "Республика Уганда",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.182",
+     "name": "Республика Узбекистан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.183",
+     "name": "Республика Филиппины",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.184",
+     "name": "Республика Хорватия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.185",
+     "name": "Республика Чад",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.186",
+     "name": "Республика Черногория",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.187",
+     "name": "Республика Чили",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.188",
+     "name": "Республика Эквадор",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.189",
+     "name": "Республика Экваториальная Гвинея",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.190",
+     "name": "Республика Эль-Сальвадор",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.191",
+     "name": "Республика Южный Судан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.192",
+     "name": "Республики Ботсвана",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.193",
+     "name": "Реюньон",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.194",
+     "name": "Российская Федерация",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.195",
+     "name": "Руандийская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.196",
+     "name": "Румыния",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.197",
+     "name": "Святая Елена, Остров Вознесения И Тристан-Да-Кунья",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.198",
+     "name": "Сен Бартелеми",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.199",
+     "name": "Сен-Мартен (Нидерландская часть)",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.200",
+     "name": "СЕН МАРТИН (Французская часть)",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.201",
+     "name": "Сен-Пьер И Микелон",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.202",
+     "name": "Сент-Винсент И Гренадины",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.203",
+     "name": "Сент-Люсия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.204",
+     "name": "Синт Мартен (Голландская часть)",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.205",
+     "name": "Сирийская Арабская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.206",
+     "name": "Словацкая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.207",
+     "name": "Содружество Багамы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.208",
+     "name": "Содружество Доминики",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.209",
+     "name": "Содружество Северных Марианских Островов",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.210",
+     "name": "Соединенное Королевство Великобритании и Северной Ирландии",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.211",
+     "name": "Соединенные Штаты Америки",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.212",
+     "name": "Соломоновы Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.213",
+     "name": "Социалистическая Республика Вьетнам",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.214",
+     "name": "Союз Коморы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.215",
+     "name": "Союз Мьянма",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.216",
+     "name": "Специальный Административный Регион Китая Гонконг",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.217",
+     "name": "Специальный Административный Регион Китая Макао",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.218",
+     "name": "Султанат Оман",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.219",
+     "name": "Тайвань (Китай)",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.220",
+     "name": "Тоголезская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.221",
+     "name": "Токелау",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.222",
+     "name": "Тувалу",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.223",
+     "name": "Тунисская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.224",
+     "name": "Турецкая Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.225",
+     "name": "Туркменистан",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.226",
+     "name": "Украина",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.227",
+     "name": "Уоллис И Футуна",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.228",
+     "name": "Фарерские Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.229",
+     "name": "Федеративная Демократическая Республика Эфиопия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.230",
+     "name": "Федеративная Республика Бразилия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.231",
+     "name": "Федеративная Республика Германия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.232",
+     "name": "Федеративная Республика Нигерия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.233",
+     "name": "Федеративная Республика Сомали",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.234",
+     "name": "Федеративные Штаты Микронезии",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.235",
+     "name": "Федерация Сент-Китс И Невис",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.236",
+     "name": "Финляндская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.237",
+     "name": "Фолклендские Острова (Мальвинские)",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.238",
+     "name": "Французская Гвиана",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.239",
+     "name": "Французская Полинезия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.240",
+     "name": "Французская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.241",
+     "name": "Французские Южные Территории",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.242",
+     "name": "Центральноафриканская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.243",
+     "name": "Чешская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.244",
+     "name": "Швейцарская Конфедерация",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.245",
+     "name": "Шпицберген И Ян-Майен",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.246",
+     "name": "Эсватини Королевство Эсватини",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.247",
+     "name": "Эстонская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.248",
+     "name": "Южная Джорджия И Южные Сандвичевы Острова",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.249",
+     "name": "Южно-Африканская Республика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.250",
+     "name": "Ямайка",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "country.251",
+     "name": "Япония",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "character_types": {
+   "title": "Типы характера",
+   "description": "Описание для характеристики ученика.",
+   "items": [
+    {
+     "code": "char.01",
+     "name": "Гипертим",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Подвижные, энергичные, обращенные к миру люди"
+    },
+    {
+     "code": "char.02",
+     "name": "Демонстративный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Любят быть в центре внимания, умеют манипулировать с помощью своих эмоций"
+    },
+    {
+     "code": "char.03",
+     "name": "Конформный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Стремятся жить как все, боятся перемен"
+    },
+    {
+     "code": "char.04",
+     "name": "Напряженно-аффективный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Свойственны мрачность и гневливость, хуже всего переносят ситуации, где ущемляют их интересы, амбициозны и упорны"
+    },
+    {
+     "code": "char.05",
+     "name": "Неустойчивый",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Непослушные, неорганизованные, им свойственны легкость и беззаботность; легко попадают под дурное влияние"
+    },
+    {
+     "code": "char.06",
+     "name": "Смешанный тип",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Человеку от рождения достаются основы двух разных типов характера, либо в течение жизни черты одного типа характера накладываются на основу другого"
+    },
+    {
+     "code": "char.07",
+     "name": "Тревожный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Характерны повышенная чувствительность и нервно-психическая слабость"
+    },
+    {
+     "code": "char.08",
+     "name": "Эмоционально-лабильный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Очень эмоциональны, привязчивы, увлечения непостоянны"
+    }
+   ]
+  },
+  "intelligence_types": {
+   "title": "Типы интеллекта",
+   "description": "Описание для характеристики ученика.",
+   "items": [
+    {
+     "code": "intel.01",
+     "name": "Вербально-лингвистический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым вербально-лингвистическим интеллектом способны обрабатывать большие объёмы информации, хорошо объясняют, убедительно отстаивают свою позицию, часто любят читать и быстро осваивают звуко-буквенный анализ слова"
+    },
+    {
+     "code": "intel.02",
+     "name": "Визуально-пространственный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым визуально-пространственным интеллектом легко оценивают форму, размеры и удалённость предметов, чаще других обладают развитым образным мышлением, быстро понимают принципы трёхмерной геометрии, создают визуальные и пространственные образы, легко ориентируются на местности"
+    },
+    {
+     "code": "intel.03",
+     "name": "Внутриличностный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым внутриличностным интеллектом склонны к рефлексии и оценке своих поступков и мыслей, легко переносят одиночество, формируют адекватную самооценку, понимают свои желания и точно знают, что чувствуют"
+    },
+    {
+     "code": "intel.04",
+     "name": "Духовный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым духовным интеллектом энергичны, храбры, решительны, оригинальны, изобретательны и обычно энтузиасты с развитой интуицией. Они достаточно легко изобретают и пробуют что-то новое"
+    },
+    {
+     "code": "intel.05",
+     "name": "Логико-математический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с таким интеллектом легко мыслят абстрактно, оперируют числами и строят иерархии. Легко сравнивают и анализируют данные, разносят их по базам"
+    },
+    {
+     "code": "intel.06",
+     "name": "Межличностный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым межличностным интеллектом эмпатичны, владеют вербальными и невербальными средствами коммуникации, легко строят коммуникацию с другими людьми, могут работать в команде — подчиняться и руководить, обладают яркими организаторскими способностями"
+    },
+    {
+     "code": "intel.07",
+     "name": "Ментальный (логический)",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым ментальным интеллектом принимают взвешенные решения, думают логическими цепочками, упорядочивают всю информацию, склонны к точным наукам"
+    },
+    {
+     "code": "intel.08",
+     "name": "Музыкально-ритмический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым музыкально-ритмическим интеллектом обладают тонким слухом и чувством ритма, легко запоминают ноты, песни и мелодии, могут по памяти сыграть композицию"
+    },
+    {
+     "code": "intel.09",
+     "name": "Натуралистический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым натуралистическим интеллектом проявляют интерес к экологии, биологии, географии и астрономии. Они любят наблюдать за животными и умеют распознавать различные виды растений"
+    },
+    {
+     "code": "intel.10",
+     "name": "Телесно-кинестетический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым телесно-кинестетическим интеллектом хорошо скоординированы, они ловкие и выносливые"
+    },
+    {
+     "code": "intel.11",
+     "name": "Физический",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым физическим интеллектом хорошо скоординированы, выносливы, грациозны и обладают ловкостью, обычно с радостью участвуют в командных соревнованиях или организовывают их сами. Способны увеличить продуктивность деятельности без энергетических затрат"
+    },
+    {
+     "code": "intel.12",
+     "name": "Экзистенциальный (философский)",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым экзистенциальным интеллектом могут выдвигать различные теории о появлении человека, разума, Вселенной, часто задаются вопросами о собственном предназначении, смысле жизни, почему в мире так много зла"
+    },
+    {
+     "code": "intel.13",
+     "name": "Эмоциональный",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "Люди с развитым эмоциональным интеллектом способны управлять своими эмоциями, давать оценку поступкам героев, избегать негативных последствий стресса и строить отношения с другими людьми на понимании их чувств"
+    }
+   ]
+  }
+ }
+}
