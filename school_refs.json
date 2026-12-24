@@ -1,8 +1,8 @@
 {
  "format": "schoolrefs",
  "schema": 1,
- "version": "2026.12.24.2",
- "date": "2026-12-23",
+ "version": "2026.12.24.3",
+ "date": "2026-12-24",
  "countries": {
   "BY": "Беларусь",
   "RU": "Россия"
@@ -5253,6 +5253,2166 @@
       "RU"
      ],
      "desc": "Люди с развитым эмоциональным интеллектом способны управлять своими эмоциями, давать оценку поступкам героев, избегать негативных последствий стресса и строить отношения с другими людьми на понимании их чувств"
+    }
+   ]
+  },
+  "lib_edition_types": {
+   "title": "Библиотека: виды изданий",
+   "description": "SchoolLibrary, поле «Сведения к заглавию» в карточке издания.",
+   "items": [
+    {
+     "code": "libtype.01",
+     "name": "учебник",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.02",
+     "name": "учебное пособие",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.03",
+     "name": "учебно-методическое пособие",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.04",
+     "name": "учебное наглядное пособие",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.05",
+     "name": "пособие для учащихся",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.06",
+     "name": "пособие для учителей",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.07",
+     "name": "рабочая тетрадь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.08",
+     "name": "практикум",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.09",
+     "name": "сборник задач",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.10",
+     "name": "сборник упражнений",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.11",
+     "name": "сборник диктантов",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.12",
+     "name": "тесты",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.13",
+     "name": "дидактические материалы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.14",
+     "name": "хрестоматия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.15",
+     "name": "нотная хрестоматия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.16",
+     "name": "книга для чтения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.17",
+     "name": "атлас",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.18",
+     "name": "контурные карты",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.19",
+     "name": "словарь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.20",
+     "name": "справочник",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.21",
+     "name": "энциклопедия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.22",
+     "name": "методические рекомендации",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.23",
+     "name": "учебная программа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.24",
+     "name": "роман",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.25",
+     "name": "повесть",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.26",
+     "name": "рассказы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.27",
+     "name": "сказки",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.28",
+     "name": "стихи",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.29",
+     "name": "поэма",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtype.30",
+     "name": "пьеса",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_genres": {
+   "title": "Библиотека: жанры",
+   "description": "SchoolLibrary, поле «Жанр» в карточке книги и отбор в каталоге.",
+   "items": [
+    {
+     "code": "libgenre.01",
+     "name": "Роман",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.02",
+     "name": "Повесть",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.03",
+     "name": "Рассказы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.04",
+     "name": "Сказки",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.05",
+     "name": "Стихи",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.06",
+     "name": "Поэма",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.07",
+     "name": "Пьеса",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.08",
+     "name": "Басни",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.09",
+     "name": "Мифы и легенды",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.10",
+     "name": "Былины и предания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.11",
+     "name": "Фантастика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.12",
+     "name": "Фэнтези",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.13",
+     "name": "Приключения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.14",
+     "name": "Детектив",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.15",
+     "name": "Исторический роман",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.16",
+     "name": "Научно-популярное издание",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.17",
+     "name": "Биография",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.18",
+     "name": "Воспоминания",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.19",
+     "name": "Публицистика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.20",
+     "name": "Комикс",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.21",
+     "name": "Энциклопедия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.22",
+     "name": "Словарь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.23",
+     "name": "Справочник",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.24",
+     "name": "Методическое пособие",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libgenre.25",
+     "name": "Хрестоматия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_topics": {
+   "title": "Библиотека: рубрики",
+   "description": "SchoolLibrary, поле «Рубрики» и темы каталога на странице «Мой формуляр».",
+   "items": [
+    {
+     "code": "libtopic.01",
+     "name": "Белорусская литература",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.02",
+     "name": "Русская литература",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.03",
+     "name": "Зарубежная литература",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.ru.01",
+     "name": "Литература народов России",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.04",
+     "name": "Детская литература",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.05",
+     "name": "Устное народное творчество",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.by.01",
+     "name": "История Беларуси",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "libtopic.ru.02",
+     "name": "История России",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.06",
+     "name": "Всемирная история",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.07",
+     "name": "Великая Отечественная война",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.08",
+     "name": "Государственные символы",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.09",
+     "name": "Краеведение",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.10",
+     "name": "Природа и экология",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.11",
+     "name": "Животные",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.12",
+     "name": "Растения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.13",
+     "name": "География и путешествия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.14",
+     "name": "Космос",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.15",
+     "name": "Математика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.16",
+     "name": "Физика",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.17",
+     "name": "Химия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.18",
+     "name": "Информатика и компьютеры",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.19",
+     "name": "Техника и изобретения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.20",
+     "name": "Здоровый образ жизни",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.21",
+     "name": "Безопасность",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.22",
+     "name": "Правила дорожного движения",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.23",
+     "name": "Профориентация",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.24",
+     "name": "Психология",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.25",
+     "name": "Этикет и общение",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.26",
+     "name": "Семья",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.27",
+     "name": "Искусство",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.28",
+     "name": "Музыка",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.29",
+     "name": "Театр и кино",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.30",
+     "name": "Рукоделие и кулинария",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.31",
+     "name": "Спорт",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.32",
+     "name": "Религия",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.33",
+     "name": "Право",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libtopic.34",
+     "name": "Экономика и финансовая грамотность",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_edition_languages": {
+   "title": "Библиотека: языки изданий",
+   "description": "SchoolLibrary, поле «Язык» в карточке издания.",
+   "items": [
+    {
+     "code": "liblang.01",
+     "name": "Русский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.02",
+     "name": "Белорусский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.03",
+     "name": "Английский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.04",
+     "name": "Немецкий",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.05",
+     "name": "Французский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.06",
+     "name": "Испанский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.07",
+     "name": "Китайский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.08",
+     "name": "Польский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.09",
+     "name": "Литовский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.10",
+     "name": "Украинский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.11",
+     "name": "Латинский",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "liblang.12",
+     "name": "Два и более языков",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_cities": {
+   "title": "Библиотека: места издания",
+   "description": "SchoolLibrary, поле «Место издания».",
+   "items": [
+    {
+     "code": "libcity.01",
+     "name": "Минск",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.02",
+     "name": "Витебск",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.03",
+     "name": "Гомель",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.04",
+     "name": "Гродно",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.05",
+     "name": "Брест",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.06",
+     "name": "Могилёв",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.07",
+     "name": "Мозырь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.08",
+     "name": "Москва",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.09",
+     "name": "Санкт-Петербург",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.10",
+     "name": "Ленинград",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "для изданий до 1991 года"
+    },
+    {
+     "code": "libcity.11",
+     "name": "Киев",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.12",
+     "name": "Ростов-на-Дону",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.13",
+     "name": "Екатеринбург",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.14",
+     "name": "Новосибирск",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libcity.15",
+     "name": "Казань",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_publishers": {
+   "title": "Библиотека: издательства",
+   "description": "SchoolLibrary, поле «Издательство»; parent — город, он подставляется в «Место издания».",
+   "items": [
+    {
+     "code": "libpub.01",
+     "name": "Народная асвета",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.02",
+     "name": "Адукацыя і выхаванне",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.03",
+     "name": "Национальный институт образования",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.04",
+     "name": "Академия образования",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.05",
+     "name": "Аверсэв",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.06",
+     "name": "Пачатковая школа",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.07",
+     "name": "Экоперспектива",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.08",
+     "name": "Издательский центр БГУ",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.09",
+     "name": "Белкартография",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.10",
+     "name": "Сэр-Вит",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.11",
+     "name": "Жасскон",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.12",
+     "name": "РИВШ",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.13",
+     "name": "Вышэйшая школа",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.14",
+     "name": "Мастацкая літаратура",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.15",
+     "name": "Беларусь",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.16",
+     "name": "Беларуская Энцыклапедыя імя П. Броўкі",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.17",
+     "name": "Беларуская навука",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.18",
+     "name": "Звязда",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.19",
+     "name": "Харвест",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.20",
+     "name": "Попурри",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.01"
+    },
+    {
+     "code": "libpub.21",
+     "name": "Белый Ветер",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.07"
+    },
+    {
+     "code": "libpub.22",
+     "name": "Выснова",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.07"
+    },
+    {
+     "code": "libpub.23",
+     "name": "Просвещение",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.24",
+     "name": "Дрофа",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.25",
+     "name": "Вентана-Граф",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.26",
+     "name": "Русское слово",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.27",
+     "name": "Бином. Лаборатория знаний",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.28",
+     "name": "ВАКО",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.29",
+     "name": "Детская литература",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.30",
+     "name": "Росмэн",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.31",
+     "name": "Эксмо",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.32",
+     "name": "АСТ",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.33",
+     "name": "Махаон",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.34",
+     "name": "Самокат",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.08"
+    },
+    {
+     "code": "libpub.35",
+     "name": "Азбука",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.09"
+    },
+    {
+     "code": "libpub.36",
+     "name": "Речь",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.09"
+    },
+    {
+     "code": "libpub.37",
+     "name": "Питер",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "parent": "libcity.09"
+    }
+   ]
+  },
+  "lib_places": {
+   "title": "Библиотека: места хранения",
+   "description": "SchoolLibrary, где стоит экземпляр.",
+   "items": [
+    {
+     "code": "libplace.01",
+     "name": "Абонемент",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.02",
+     "name": "Читальный зал",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.03",
+     "name": "Книгохранилище",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.04",
+     "name": "Хранилище учебников",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.05",
+     "name": "Справочный фонд",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.06",
+     "name": "Методический кабинет",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libplace.07",
+     "name": "Начальная школа",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_sources": {
+   "title": "Библиотека: источники поступления",
+   "description": "SchoolLibrary, графа «Источник поступления» книг суммарного учёта.",
+   "items": [
+    {
+     "code": "libsrc.by.01",
+     "name": "Отдел образования",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "libsrc.ru.01",
+     "name": "Орган управления образованием",
+     "countries": [
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.01",
+     "name": "Издательство",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.02",
+     "name": "Книжный магазин",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.03",
+     "name": "Подписка",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.04",
+     "name": "Дар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.05",
+     "name": "Обмен",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.06",
+     "name": "Взамен утраченных",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.07",
+     "name": "Другая библиотека",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libsrc.08",
+     "name": "Средства родителей",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_funding": {
+   "title": "Библиотека: источники средств",
+   "description": "SchoolLibrary, за какие средства куплено издание.",
+   "items": [
+    {
+     "code": "libfund.01",
+     "name": "Бюджет",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libfund.02",
+     "name": "Внебюджетные средства",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libfund.03",
+     "name": "Дар",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libfund.04",
+     "name": "Спонсорская помощь",
+     "countries": [
+      "BY",
+      "RU"
+     ]
+    },
+    {
+     "code": "libfund.by.01",
+     "name": "Плата за пользование учебниками",
+     "countries": [
+      "BY"
+     ]
+    },
+    {
+     "code": "libfund.ru.01",
+     "name": "Субвенция",
+     "countries": [
+      "RU"
+     ]
+    }
+   ]
+  },
+  "lib_writeoff_reasons": {
+   "title": "Библиотека: причины выбытия",
+   "description": "SchoolLibrary, причина в акте на исключение.",
+   "items": [
+    {
+     "code": "libout.01",
+     "name": "ветхость",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.02",
+     "name": "дефектность",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.03",
+     "name": "устарелость по содержанию",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.04",
+     "name": "непрофильность",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.05",
+     "name": "излишняя экземплярность",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.06",
+     "name": "утрата",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.07",
+     "name": "истечение срока хранения",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "desc": "журналы, газеты и документы, не взятые на баланс",
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    },
+    {
+     "code": "libout.08",
+     "name": "передача в другую библиотеку",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "note": "термин Инструкции, утв. постановлением Минкультуры от 01.12.2022 № 111 (на школы не распространяется)"
+    }
+   ]
+  },
+  "lib_bbk": {
+   "title": "Библиотека: разделы ББК",
+   "description": "SchoolLibrary, поле «ББК» и отчёт «Состав фонда». Индекс — в ext_code. Краткий перечень для школьной библиотеки, сверяйте со своими таблицами ББК.",
+   "items": [
+    {
+     "code": "libbbk.01",
+     "name": "Общенаучное и междисциплинарное знание",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "1"
+    },
+    {
+     "code": "libbbk.02",
+     "name": "Естественные науки в целом",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "20"
+    },
+    {
+     "code": "libbbk.03",
+     "name": "Человек и окружающая среда. Экология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "20.1"
+    },
+    {
+     "code": "libbbk.04",
+     "name": "Физико-математические науки",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "22"
+    },
+    {
+     "code": "libbbk.05",
+     "name": "Математика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "22.1"
+    },
+    {
+     "code": "libbbk.06",
+     "name": "Механика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "22.2"
+    },
+    {
+     "code": "libbbk.07",
+     "name": "Физика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "22.3"
+    },
+    {
+     "code": "libbbk.08",
+     "name": "Астрономия",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "22.6"
+    },
+    {
+     "code": "libbbk.09",
+     "name": "Химия",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "24"
+    },
+    {
+     "code": "libbbk.10",
+     "name": "Науки о Земле",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "26"
+    },
+    {
+     "code": "libbbk.11",
+     "name": "Геология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "26.3"
+    },
+    {
+     "code": "libbbk.12",
+     "name": "География",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "26.8"
+    },
+    {
+     "code": "libbbk.13",
+     "name": "Биология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "28"
+    },
+    {
+     "code": "libbbk.14",
+     "name": "Ботаника",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "28.5"
+    },
+    {
+     "code": "libbbk.15",
+     "name": "Зоология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "28.6"
+    },
+    {
+     "code": "libbbk.16",
+     "name": "Биология человека",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "28.7"
+    },
+    {
+     "code": "libbbk.17",
+     "name": "Техника",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "3"
+    },
+    {
+     "code": "libbbk.18",
+     "name": "Энергетика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "31"
+    },
+    {
+     "code": "libbbk.19",
+     "name": "Радиоэлектроника",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "32"
+    },
+    {
+     "code": "libbbk.20",
+     "name": "Вычислительная техника. Программирование",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "32.97"
+    },
+    {
+     "code": "libbbk.21",
+     "name": "Машиностроение",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "34"
+    },
+    {
+     "code": "libbbk.22",
+     "name": "Пищевые производства. Кулинария",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "36"
+    },
+    {
+     "code": "libbbk.23",
+     "name": "Лёгкая промышленность. Домоводство",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "37"
+    },
+    {
+     "code": "libbbk.24",
+     "name": "Строительство",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "38"
+    },
+    {
+     "code": "libbbk.25",
+     "name": "Транспорт",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "39"
+    },
+    {
+     "code": "libbbk.26",
+     "name": "Сельское и лесное хозяйство",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "4"
+    },
+    {
+     "code": "libbbk.27",
+     "name": "Здравоохранение и медицина",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "5"
+    },
+    {
+     "code": "libbbk.28",
+     "name": "Общественные науки в целом",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "60"
+    },
+    {
+     "code": "libbbk.29",
+     "name": "История. Исторические науки",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63"
+    },
+    {
+     "code": "libbbk.30",
+     "name": "История",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.3"
+    },
+    {
+     "code": "libbbk.31",
+     "name": "Всемирная история",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.3(0)"
+    },
+    {
+     "code": "libbbk.32",
+     "name": "История России",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.3(2)"
+    },
+    {
+     "code": "libbbk.33",
+     "name": "История Беларуси",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.3(4Беи)"
+    },
+    {
+     "code": "libbbk.34",
+     "name": "Археология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.4"
+    },
+    {
+     "code": "libbbk.35",
+     "name": "Этнография",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "63.5"
+    },
+    {
+     "code": "libbbk.36",
+     "name": "Экономика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "65"
+    },
+    {
+     "code": "libbbk.37",
+     "name": "Политика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "66"
+    },
+    {
+     "code": "libbbk.38",
+     "name": "Право",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "67"
+    },
+    {
+     "code": "libbbk.39",
+     "name": "Военное дело",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "68"
+    },
+    {
+     "code": "libbbk.40",
+     "name": "Культурология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "71"
+    },
+    {
+     "code": "libbbk.41",
+     "name": "Наука",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "72"
+    },
+    {
+     "code": "libbbk.42",
+     "name": "Образование и педагогика",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "74"
+    },
+    {
+     "code": "libbbk.43",
+     "name": "Физическая культура и спорт",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "75"
+    },
+    {
+     "code": "libbbk.44",
+     "name": "Средства массовой информации. Книжное дело",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "76"
+    },
+    {
+     "code": "libbbk.45",
+     "name": "Досуг",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "77"
+    },
+    {
+     "code": "libbbk.46",
+     "name": "Библиотечное дело",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "78"
+    },
+    {
+     "code": "libbbk.47",
+     "name": "Охрана памятников. Музейное дело",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "79"
+    },
+    {
+     "code": "libbbk.48",
+     "name": "Филология в целом",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "80"
+    },
+    {
+     "code": "libbbk.49",
+     "name": "Языкознание",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "81"
+    },
+    {
+     "code": "libbbk.50",
+     "name": "Фольклор",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "82"
+    },
+    {
+     "code": "libbbk.51",
+     "name": "Литературоведение",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "83"
+    },
+    {
+     "code": "libbbk.52",
+     "name": "Художественная литература",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "84"
+    },
+    {
+     "code": "libbbk.53",
+     "name": "Всемирная литература. Сборники",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "84(0)"
+    },
+    {
+     "code": "libbbk.54",
+     "name": "Русская художественная литература",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "84(2Рос)"
+    },
+    {
+     "code": "libbbk.55",
+     "name": "Белорусская художественная литература",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "84(4Беи)"
+    },
+    {
+     "code": "libbbk.56",
+     "name": "Литература для детей",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "84Д"
+    },
+    {
+     "code": "libbbk.57",
+     "name": "Искусство",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "85"
+    },
+    {
+     "code": "libbbk.58",
+     "name": "Религия",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "86"
+    },
+    {
+     "code": "libbbk.59",
+     "name": "Философия",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "87"
+    },
+    {
+     "code": "libbbk.60",
+     "name": "Психология",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "88"
+    },
+    {
+     "code": "libbbk.61",
+     "name": "Библиографические пособия",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "91"
+    },
+    {
+     "code": "libbbk.62",
+     "name": "Справочные издания",
+     "countries": [
+      "BY",
+      "RU"
+     ],
+     "ext_code": "92"
     }
    ]
   }

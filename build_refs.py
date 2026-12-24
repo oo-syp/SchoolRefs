@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Сборка справочников SchoolGrade / SchoolTest.
+"""Сборка справочников SchoolGrade / SchoolTest / SchoolLibrary.
 
     python build_refs.py [--version 2026.12.23] [--prev school_refs.json]
 

@@ -1,6 +1,6 @@
-# SchoolRefs — справочники SchoolGrade и SchoolTest
+# SchoolRefs — справочники SchoolGrade, SchoolTest и SchoolLibrary
 
-Общие справочники для программ SchoolGrade и SchoolTest: предметы, виды и типы учреждений,
+Общие справочники для программ SchoolGrade, SchoolTest и SchoolLibrary: предметы, виды и типы учреждений,
 типы классов, языки, уровни образования, формы обучения, характеристики семьи и т. д.
 Один файл на обе страны: у каждой записи указано, для какой страны она действует
 (`BY` — Беларусь, `RU` — Россия). Программа показывает записи режима, выбранного
@@ -73,3 +73,14 @@
 | equipment | Виды оборудования | План кабинета, «Оснащённость» |
 | countries | Страны мира | Гражданство, прибытие |
 | character_types, intelligence_types | Типы характера и интеллекта | Характеристика ученика |
+| lib_edition_types | Библиотека: виды изданий | SchoolLibrary: «Сведения к заглавию» |
+| lib_genres | Библиотека: жанры | SchoolLibrary: карточка книги, каталог |
+| lib_topics | Библиотека: рубрики | SchoolLibrary: карточка, темы каталога |
+| lib_edition_languages | Библиотека: языки изданий | SchoolLibrary: карточка издания |
+| lib_cities | Библиотека: места издания | SchoolLibrary: карточка издания |
+| lib_publishers | Библиотека: издательства (parent — город) | SchoolLibrary: карточка издания |
+| lib_places | Библиотека: места хранения | SchoolLibrary: экземпляры |
+| lib_sources | Библиотека: источники поступления | SchoolLibrary: поступление, суммарный учёт |
+| lib_funding | Библиотека: источники средств | SchoolLibrary: поступление, подписка |
+| lib_writeoff_reasons | Библиотека: причины выбытия | SchoolLibrary: акт на исключение |
+| lib_bbk | Библиотека: разделы ББК (ext_code — индекс) | SchoolLibrary: карточка, «Состав фонда» |
